@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alex Nguyen · Software Engineer and PhD Researcher</title>
+  <meta name="description" content="Portfolio of Alex Nguyen: software engineer and PhD researcher in computer science. Satellite image segmentation, national-scale water-quality modelling, and open-source Go and Python apps.">
+  <meta property="og:title" content="Alex Nguyen · Software Engineer and PhD Researcher">
+  <meta property="og:description" content="Satellite image segmentation, national-scale water-quality modelling, and open-source Go and Python apps.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1316" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6e78'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3EAN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">Alex Nguyen</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#research">Research</a>
+        <a href="#open-source">Open source</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero wrap" id="top">
+      <p class="kicker">Software engineer · PhD researcher in computer science</p>
+      <h1>I build data pipelines and models,<br class="br-wide"> and check every result I report.</h1>
+      <p class="lede">
+        I'm finishing a PhD in computer science at La Trobe University. My research turns free
+        Sentinel-2 satellite images into water-quality estimates for rivers and lakes across Australia,
+        working with the Bureau of Meteorology and CSIRO. Outside research I build and maintain
+        open-source apps in Go and Python for a community firmware project. I like small, testable
+        changes, pipelines anyone can re-run, and results I can explain.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="#research">See my research</a>
+        <a class="btn" href="https://github.com/alexnguyen96" rel="noopener">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          alexnguyen96
+        </a>
+        <a class="btn" href="https://github.com/group-a-study" rel="noopener">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          group-a-study <span class="muted">(open-source apps)</span>
+        </a>
+      </div>
+
+      <dl class="facts">
+        <div><dt>1 + 2</dt><dd>journal paper published, two more under review or in preparation</dd></div>
+        <div><dt>9</dt><dd>pull requests merged into an open-source firmware (279★)</dd></div>
+        <div><dt>7</dt><dd>Go apps shipped, with automated tests and CI releases</dd></div>
+        <div><dt>2017</dt><dd>teaching programming, databases and analytics since</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============================== RESEARCH ============================== -->
+    <section class="section" id="research" aria-labelledby="research-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Research</p>
+          <h2 id="research-h">From satellite pixels to water-quality estimates</h2>
+          <p class="section-intro">
+            PhD thesis: <em>Neural Network-Based Satellite Image Analysis for Land Cover and Water Quality
+            Predictions</em>. La Trobe University, 2022–2026. Field sampling is slow, costly and often
+            impossible in remote places. Satellites see everywhere, every few days, for free. My thesis
+            builds the steps needed to turn those images into water-quality estimates you can trust.
+          </p>
+        </header>
+
+        <ol class="pipeline" aria-label="Thesis pipeline">
+          <li>
+            <a href="#cosmos">
+              <span class="step">Part 1</span>
+              <strong>Find the water</strong>
+              <span>Segment huge satellite scenes without cutting away their context.</span>
+            </a>
+          </li>
+          <li>
+            <a href="#turbidity">
+              <span class="step">Part 2</span>
+              <strong>Estimate turbidity</strong>
+              <span>A national benchmark of ten models under five ways of testing them.</span>
+            </a>
+          </li>
+          <li>
+            <a href="#weather">
+              <span class="step">Part 3</span>
+              <strong>Add weather context</strong>
+              <span>Join weather and river-gauge data, and test LLM-written rules.</span>
+            </a>
+          </li>
+        </ol>
+
+        <!-- ---------- Project 1: COSMOS ---------- -->
+        <article class="project" id="cosmos">
+          <header class="project-head">
+            <div class="chips">
+              <span class="chip chip-pub">Published 2025</span>
+              <span class="chip">Open access</span>
+            </div>
+            <h3>COSMOS: segmenting 4K satellite images on one GPU</h3>
+            <p class="venue">International Journal of Applied Earth Observation and Geoinformation, vol. 142, 104743</p>
+          </header>
+
+          <div class="project-body">
+            <div class="prose">
+              <h4>The problem</h4>
+              <p>
+                A satellite scene can hold billions of pixels, far more than a GPU can fit. The usual fix is
+                to cut it into small tiles, but a tile on its own loses context. A patch of water could be a
+                river or a lake, and you can't tell without seeing more. The only earlier method that kept the
+                full context needed three GPUs and 1 TB of RAM.
+              </p>
+              <h4>What I built</h4>
+              <p>
+                COSMOS splits the work into three phases. First, it fine-tunes two encoders together
+                (SegFormer and the Segment Anything Model) on 1K patches. Second, it runs the frozen encoders
+                over each scene once and caches their outputs to disk. Third, it reloads and stitches those
+                outputs back into 4K patches and trains a light decoder that sees the whole patch at once.
+                The heavy encoders never touch a 4K image, so memory stays small.
+              </p>
+              <h4>Results</h4>
+              <ul class="ticks">
+                <li>New state of the art on three public benchmarks.</li>
+                <li><strong>78.5% mIoU</strong> on Five-Billion-Pixels, 4.5 points above the previous best.</li>
+                <li><strong>83.1% mIoU</strong> on GID, about 5 points above the previous best.</li>
+                <li>Trains on a single 24 GB GPU with under 5 GB of CPU RAM.</li>
+              </ul>
+              <p class="stack"><span>PyTorch</span><span>SegFormer</span><span>Segment Anything</span><span>Transformers</span><span>NumPy</span></p>
+              <p class="links">
+                <a href="https://www.sciencedirect.com/science/article/pii/S1569843225003905" rel="noopener">Read the paper (open access) →</a>
+                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5131276" rel="noopener">Preprint on SSRN →</a>
+              </p>
+            </div>
+
+            <aside class="hw" aria-label="Hardware needed: earlier method versus COSMOS">
+              <p class="hw-title">Same task, very different hardware</p>
+              <div class="hw-grid">
+                <span></span>
+                <span class="hw-col-head">Earlier full-context method</span>
+                <span class="hw-col-head hw-ours">COSMOS</span>
+
+                <span class="hw-label">GPUs</span>
+                <span class="hw-cell"><span class="gpus"><i></i><i></i><i></i></span> 3 × 24 GB</span>
+                <span class="hw-cell hw-ours"><span class="gpus"><i></i></span> 1 × 24 GB</span>
+
+                <span class="hw-label">CPU RAM</span>
+                <span class="hw-cell"><span class="bar"><b style="width:100%"></b></span> 1,024 GB</span>
+                <span class="hw-cell hw-ours"><span class="bar"><b class="tiny"></b></span> &lt; 5 GB</span>
+
+                <span class="hw-label">Extra</span>
+                <span class="hw-cell muted">n/a</span>
+                <span class="hw-cell hw-ours">disk cache for embeddings</span>
+              </div>
+              <p class="hw-note">About 200× less CPU RAM, with one GPU instead of three.</p>
+            </aside>
+          </div>
+
+          <figure class="plate">
+            <a href="assets/img/cosmos-pipeline.jpg"><img src="assets/img/cosmos-pipeline.jpg" width="1400" height="740" loading="lazy" alt="Diagram of the three COSMOS phases: fine-tune SAM and SegFormer encoders on 1K patches, save their features to disk, then reload and fuse them to train a 4K decoder."></a>
+            <figcaption>The three phases of COSMOS. The encoders run once on 1K patches. Their outputs are saved to disk, then stitched back into 4K inputs for the decoder.</figcaption>
+          </figure>
+
+          <figure class="plate">
+            <a href="assets/img/cosmos-inria.jpg"><img src="assets/img/cosmos-inria.jpg" width="1600" height="558" loading="lazy" alt="Building segmentation on an aerial image. Panels: image, ground truth, ISDNet, FCtL and COSMOS. COSMOS shows the fewest red (missed) and blue (false) buildings."></a>
+            <figcaption>Building segmentation on the Inria Aerial benchmark. Red marks missed buildings, blue marks false alarms. COSMOS (right) uses the context of the whole 4K patch. The ISDNet and FCtL outputs are taken from Guo et al. (2022).</figcaption>
+          </figure>
+        </article>
+
+        <!-- ---------- Project 2: Turbidity benchmark ---------- -->
+        <article class="project" id="turbidity">
+          <header class="project-head">
+            <div class="chips">
+              <span class="chip chip-review">Under review</span>
+            </div>
+            <h3>A national turbidity benchmark for Australian inland waters</h3>
+            <p class="venue">ISPRS Journal of Photogrammetry and Remote Sensing (submitted)</p>
+          </header>
+
+          <div class="project-body">
+            <div class="prose">
+              <h4>The problem</h4>
+              <p>
+                Turbidity, how cloudy water is, is a key sign of water quality. Measuring it in the field is
+                slow and expensive, and many sites are hard to reach. Sentinel-2 images the whole country every
+                few days for free. But almost every published turbidity model is fitted to one lake or one
+                region, so nobody knew how well these models work across a whole continent.
+              </p>
+              <h4>What I did</h4>
+              <ul class="ticks">
+                <li>Built the first national-scale matchup dataset for Australian inland waters: about 2,400
+                  state-agency field measurements, each paired with Sentinel-2 reflectance from the same place
+                  and a nearby date.</li>
+                <li>Benchmarked ten models: six classical (random forest, extra trees, gradient boosting,
+                  XGBoost, LightGBM, SVR) and four deep tabular (FT-Transformer, NODE, TabNet, Wide &amp; Deep).</li>
+                <li>Tested every model under five validation splits, each tied to a real use: filling gaps at
+                  monitored sites, expanding the network into new regions, a random baseline, and two
+                  held-out-site stress tests.</li>
+              </ul>
+              <h4>What I found</h4>
+              <p>
+                <strong>How you test a model matters more than which model you pick.</strong> With the same data
+                and the same ten models, changing only the test split moved the best R² from 0.82 to 0.59.
+                Predicting new dates at known sites reaches R² 0.82. Predicting at sites the model has never
+                seen tops out around 0.69. So the right test depends on the job: forecasting at monitored sites,
+                or mapping places nobody has measured.
+              </p>
+              <p class="stack"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>PyTorch</span><span>Sentinel-2</span></p>
+            </div>
+            <figure class="plate plate-side">
+              <a href="assets/img/turbidity-sites-map.png"><img src="assets/img/turbidity-sites-map.png" width="1000" height="936" loading="lazy" alt="Map of Australia with blue dots for water monitoring stations, clustered along the east coast, Victoria, South Australia, Tasmania and the Top End."></a>
+              <figcaption>Water monitoring stations with turbidity records (locations from the Bureau of Meteorology). They cluster near the coast; the arid interior is barely measured.</figcaption>
+            </figure>
+          </div>
+
+          <figure class="plate">
+            <a href="assets/img/turbidity-validation.png"><img src="assets/img/turbidity-validation.png" width="1400" height="887" loading="lazy" alt="Dot plot of test R-squared for ten models under five validation splits. Within-site temporal is highest (best 0.82), then stratified spatial (0.69), random (0.64), turbidity spatial (0.59) and geohash hold-out (0.59)."></a>
+            <figcaption>Test-set R² for all ten models under five validation splits (each dot is one model). The split moves the best result by 0.23.</figcaption>
+          </figure>
+        </article>
+
+        <!-- ---------- Project 3: Weather + LLM rules ---------- -->
+        <article class="project" id="weather">
+          <header class="project-head">
+            <div class="chips">
+              <span class="chip chip-prep">In preparation</span>
+            </div>
+            <h3>Weather data and LLM-written rules: do they help?</h3>
+            <p class="venue">Thesis chapter and journal paper in preparation</p>
+          </header>
+
+          <div class="prose prose-wide">
+            <h4>The question</h4>
+            <p>
+              Rain washes sediment into rivers and wind stirs up lakes, yet satellite turbidity models almost
+              never see weather data. Could weather help most where it matters, at sites with no history of
+              measurements?
+            </p>
+            <div class="two-col">
+              <div>
+                <h4>What I did</h4>
+                <ul class="ticks">
+                  <li>Joined every matchup to Bureau of Meteorology weather and river-gauge records, matched by
+                    place and time.</li>
+                  <li>Re-ran the benchmark with eight models from five families: glass-box (Explainable
+                    Boosting Machine, RuleFit), kernel (SVR), deep tabular (FT-Transformer, NODE), pre-trained
+                    in-context (TabPFN v2) and two LLM-rule methods (FeatLLM, MoRE-LLM).</li>
+                  <li>Used Claude Code to draft 39 IF–THEN hydrology rules from about 65 papers. The rules are
+                    written once and stored as text, so no LLM runs at prediction time.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>What I found, after auditing my own results</h4>
+                <ul class="ticks">
+                  <li>Adding the weather block seemed to lift accuracy at unseen sites. When I traced where the
+                    gain came from, it came from site-description fields, not from the weather readings. I
+                    corrected the claim.</li>
+                  <li>I set a no-imputation rule: filling gaps with site averages leaked each site's identity
+                    into the features.</li>
+                  <li>The LLM-written rules were readable and physically sound, but added no accuracy once a
+                    strong model had the same raw data. I report them as explanation, not as a gain.</li>
+                  <li>Fully transparent models (RuleFit, Explainable Boosting) held their own against opaque
+                    deep and pre-trained models.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="stack"><span>Python</span><span>EBM</span><span>RuleFit</span><span>TabPFN</span><span>FT-Transformer</span><span>Claude Code</span><span>BoM data</span></p>
+          </div>
+
+          <figure class="plate plate-scroll">
+            <div class="scroll-x" tabindex="0" role="region" aria-label="Experiment design diagram, scrolls sideways">
+              <a href="assets/img/weather-pipeline.png"><img src="assets/img/weather-pipeline.png" width="2000" height="524" loading="lazy" alt="Experiment design: satellite reflectance features and Bureau of Meteorology weather data, plus LLM-written rules, form feature sets fed to an eight-model suite, tested under within-site temporal and stratified spatial splits."></a>
+            </div>
+            <figcaption>Experiment design. Satellite features, weather data and LLM-written rules form four feature sets. Each goes to eight models, tested on known sites and on unseen sites.</figcaption>
+          </figure>
+        </article>
+
+        <div class="practice">
+          <h3>How I run research code</h3>
+          <ul>
+            <li><strong>Small stages you can re-run.</strong> Prepare, run, summarise. Each stage reads files and writes files.</li>
+            <li><strong>Fixed splits and seeds.</strong> Train/test splits are saved to disk, and every run is seeded.</li>
+            <li><strong>Generated tables.</strong> Every number in a paper is rebuilt from code, never typed by hand.</li>
+            <li><strong>Question surprising gains.</strong> If I can't explain a result, I trace it before I report it.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== OPEN SOURCE ============================== -->
+    <section class="section section-alt" id="open-source" aria-labelledby="oss-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Open source · Oct 2026 – present</p>
+          <h2 id="oss-h">Q2 Pod: community firmware and apps</h2>
+          <p class="section-intro">
+            <a href="https://github.com/DiamondBond/q2-pod" rel="noopener">Q2 Pod</a> is community firmware for the
+            Shanling Q2 portable music player, written in Python and C (279 stars on GitHub). I contribute to the
+            firmware itself, and I build add-on apps that run on the player's embedded Linux. Each app serves a
+            phone-friendly web page over Wi-Fi for setup and control.
+          </p>
+        </header>
+
+        <div class="cards cards-4">
+          <div class="card">
+            <h3>Word-by-word lyrics</h3>
+            <p>Large synced lyrics with the sung word lit as it plays: 1,000+ lines over 16 files. Plus album lyric downloads from the LRCLIB API.</p>
+          </div>
+          <div class="card">
+            <h3>Podcast sync</h3>
+            <p>The Pocket Casts app syncs positions and queues one-way or two-way, with clear conflict rules. One failed download never blocks the queue. Fallback lookups recovered 71 of 80 episodes whose links had died.</p>
+          </div>
+          <div class="card">
+            <h3>Real-time audio</h3>
+            <p>The AirPlay app streams to AirPlay 1 and 2 speakers as lossless ALAC with PTP timing. I fixed a deadlock and moved timing to a monotonic clock to stop drift.</p>
+          </div>
+          <div class="card">
+            <h3>Reliability</h3>
+            <p>Add-on apps can always be stopped and restarted safely. Playback now resumes where it was after a reboot or a firmware update.</p>
+          </div>
+        </div>
+
+        <div class="oss-grid">
+          <div>
+            <h3 class="sub">Merged upstream pull requests</h3>
+            <ul class="pr-list">
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/111" rel="noopener"><span class="pr">#111</span> Resume: a reboot or firmware update keeps the playing place</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/110" rel="noopener"><span class="pr">#110</span> Now Playing's page dots stay put during a swipe</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/109" rel="noopener"><span class="pr">#109</span> Enhanced lyrics: large lines, the sung one lit word by word</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/95" rel="noopener"><span class="pr">#95</span> A card app's page can always stop it; Retry restarts a lost one</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/92" rel="noopener"><span class="pr">#92</span> Lyrics: a full line keeps its first and last letters</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/91" rel="noopener"><span class="pr">#91</span> Smooth wheel scroll on the lyrics page</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/90" rel="noopener"><span class="pr">#90</span> Download Album Lyrics from LRCLIB, saved beside the song</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/88" rel="noopener"><span class="pr">#88</span> Card apps get their own Streaming icon</a></li>
+              <li><a href="https://github.com/DiamondBond/q2-pod/pull/84" rel="noopener"><span class="pr">#84</span> Build: point Network Update at a fork's releases</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="sub">My apps <span class="muted">(80+ Go test files, GitHub Actions releases)</span></h3>
+            <ul class="apps">
+              <li><a href="https://github.com/group-a-study/q2-airplay" rel="noopener"><strong>q2-airplay</strong><span class="lang">Go</span><span>Play the Q2 on AirPlay 1 and 2 speakers.</span></a></li>
+              <li><a href="https://github.com/group-a-study/q2-pocket" rel="noopener"><strong>q2-pocket</strong><span class="lang">Go</span><span>Pocket Casts client with sync and an offline Up Next.</span></a></li>
+              <li><a href="https://github.com/group-a-study/q2-filebrowser" rel="noopener"><strong>q2-filebrowser</strong><span class="lang">Go</span><span>File manager in your phone's browser: upload, download, edit tags.</span></a></li>
+              <li><a href="https://github.com/group-a-study/q2-applemusic" rel="noopener"><strong>q2-applemusic</strong><span class="lang">Go</span><span>Your Apple Music library on the Q2 (subscription needed).</span></a></li>
+              <li><a href="https://github.com/group-a-study/q2-deezer" rel="noopener"><strong>q2-deezer</strong><span class="lang">Go</span><span>Your Deezer library on the Q2 (paid plan needed).</span></a></li>
+              <li><a href="https://github.com/group-a-study/q2-bandcamp" rel="noopener"><strong>q2-bandcamp</strong><span class="lang">Go</span><span>Bandcamp picks, playlists and radio shows.</span></a></li>
+              <li><a href="https://github.com/group-a-study/q2-soulseek" rel="noopener"><strong>q2-soulseek</strong><span class="lang">Go</span><span>Soulseek search client; sharing is off by default.</span></a></li>
+              <li><a href="https://github.com/group-a-study/q2-podcast" rel="noopener"><strong>q2-podcast</strong><span class="lang lang-py">Python</span><span>Firmware fork for podcasts and audiobooks: chapters, queue, transcripts.</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="workflow">
+          <h3>How I work: agent-first, test-first</h3>
+          <ol>
+            <li><strong>Brief.</strong> I write a short spec before any code.</li>
+            <li><strong>Small changes.</strong> One reviewable change per commit, built with Claude Code.</li>
+            <li><strong>Check.</strong> Automated tests, then a check on the real device.</li>
+            <li><strong>Release.</strong> GitHub Actions builds each release. I also review and merge community pull requests.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PUBLICATIONS ============================== -->
+    <section class="section" id="publications" aria-labelledby="pub-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Publications</p>
+          <h2 id="pub-h">Papers and theses</h2>
+        </header>
+        <ol class="pubs">
+          <li>
+            <span class="chip chip-pub">Published</span>
+            <p><strong>Nguyen, T. D.</strong>, He, Z., Xiang, W., &amp; Rajasekaran, R. (2025).
+              COSMOS: Context-preserving Satellite Memory-Optimized Segmentation System for Ultra Large-Scale
+              Remote Sensing Images. <em>International Journal of Applied Earth Observation and
+              Geoinformation</em>, 142, 104743.</p>
+            <p class="links">
+              <a href="https://www.sciencedirect.com/science/article/pii/S1569843225003905" rel="noopener">Paper</a>
+              <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5131276" rel="noopener">Preprint</a>
+            </p>
+          </li>
+          <li>
+            <span class="chip chip-review">Under review</span>
+            <p><strong>Nguyen, T. D.</strong>, He, Z., Lymburner, L., Bende-Michl, U., Xiang, W., &amp;
+              Rajasekaran, R. National-Scale Turbidity Estimation in Australian Inland Waters from Sentinel-2:
+              From Spectral Indices to Deep Learning under Spatial and Temporal Validation. <em>ISPRS Journal
+              of Photogrammetry and Remote Sensing</em>.</p>
+          </li>
+          <li>
+            <span class="chip chip-prep">In preparation</span>
+            <p><strong>Nguyen, T. D.</strong>, He, Z., Lymburner, L., Bende-Michl, U., Xiang, W., &amp;
+              Rajasekaran, R. From Spectral Indices to Environmental Context: Turbidity Retrieval in Australian
+              Inland Waters under Spatial and Temporal Validation.</p>
+          </li>
+          <li>
+            <span class="chip">Conference</span>
+            <p>Paper at MODSIM 2022, the International Congress on Modelling and Simulation.</p>
+          </li>
+          <li>
+            <span class="chip">PhD thesis</span>
+            <p>Neural Network-Based Satellite Image Analysis for Land Cover and Water Quality Predictions.
+              La Trobe University, 2026.</p>
+          </li>
+          <li>
+            <span class="chip">Master's thesis</span>
+            <p>Student performance during the COVID-19 move to remote learning. La Trobe University, 2021.
+              The predictive models were used by the college to target student support.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== EXPERIENCE ============================== -->
+    <section class="section section-alt" id="experience" aria-labelledby="exp-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Experience</p>
+          <h2 id="exp-h">Work and teaching</h2>
+        </header>
+
+        <ol class="timeline">
+          <li>
+            <div class="when">Oct 2026 – now</div>
+            <div class="what">
+              <h3>Open-Source Engineer <span class="org">· Q2 Pod firmware and apps (volunteer)</span></h3>
+              <p>9 merged pull requests upstream; 7 Go apps built and maintained, each with tests and CI releases. <a href="#open-source">Details above.</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2022 – 2026</div>
+            <div class="what">
+              <h3>PhD Researcher <span class="org">· La Trobe University</span></h3>
+              <p>Satellite image segmentation and national-scale water-quality modelling, with collaborators at the
+                Bureau of Meteorology and CSIRO. Built the data pipeline that joins field measurements, Sentinel-2
+                imagery and weather records. <a href="#research">Details above.</a></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2023 – now</div>
+            <div class="what">
+              <h3>Casual Tutor <span class="org">· University of Melbourne, Faculty of Business and Economics</span></h3>
+              <ul>
+                <li>MGMT90267 Artificial Intelligence in Organisations (graduate, online).</li>
+                <li>MGMT20005 Business Decision Analysis: decision trees, optimisation, simulation and
+                  sensitivity analysis in Excel and Solver.</li>
+                <li>MGMT20002 Managing Processes and Projects: process, lean and project-management methods.</li>
+                <li>I help future managers judge what AI can and cannot do, using examples from my own research.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">2017 – now</div>
+            <div class="what">
+              <h3>Academic Tutor <span class="org">· La Trobe University</span></h3>
+              <ul>
+                <li>Taught programming in Java and Python, relational databases and SQL, statistics and business
+                  analytics (Excel, Tableau, Power BI) in lectures, tutorials and labs.</li>
+                <li>Designed assignments, made short help videos, and developed content for the Project Management
+                  and Big Data on the Cloud subjects.</li>
+                <li>Run one-on-one consultations on data modelling and machine learning projects.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">2020 – 2021</div>
+            <div class="what">
+              <h3>AWS Educate Student Ambassador <span class="org">· Amazon Web Services</span></h3>
+              <p>Ran monthly AWS meetups and hands-on workshops for students across Victoria. Beta-tested
+                unreleased AWS services and reported bugs to the product team.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2020</div>
+            <div class="what">
+              <h3>Educational Developer <span class="org">· La Trobe University</span></h3>
+              <p>Built a full Project Management subject to the PMBOK standard, with Agile content. Built NLP
+                models and validation checks for a Machine Learning subject.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">2018 – 2019</div>
+            <div class="what">
+              <h3>Web Developer <span class="org">· FourPi Web Lab</span></h3>
+              <p>Built and maintained client websites in sprints with reviews and retrospectives. Turned client
+                requirements into technical plans across several clients at once, and wrote the team's
+                documentation and code-management guides.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== SKILLS + EDUCATION ============================== -->
+    <section class="section" id="skills" aria-labelledby="skills-h">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Skills and education</p>
+          <h2 id="skills-h">What I work with</h2>
+        </header>
+
+        <div class="skills">
+          <div><h3>Languages</h3><p>Python (daily), Go (daily), SQL, Java, R, JavaScript</p></div>
+          <div><h3>Backend and data</h3><p>HTTP services and web UIs in Go, REST APIs, ETL and data pipelines, data modelling, pandas, Spark, Hive, Hadoop</p></div>
+          <div><h3>Machine learning</h3><p>PyTorch, scikit-learn, XGBoost, LightGBM, TabPFN, interpretable models (EBM, RuleFit), vision transformers, SAM</p></div>
+          <div><h3>Testing and delivery</h3><p>Automated tests in Go and Python, GitHub Actions CI/CD, Git and code review, Docker, Linux (including embedded), release management</p></div>
+          <div><h3>AI tools</h3><p>Claude Code, GitHub Copilot, LLM-assisted feature and rule generation</p></div>
+          <div><h3>Cloud and ops</h3><p>AWS, Azure, self-hosted Jira and Confluence, Tailscale and ZeroTier networks</p></div>
+        </div>
+
+        <div class="edu-grid">
+          <div>
+            <h3 class="sub">Education</h3>
+            <ul class="edu">
+              <li><strong>Doctor of Philosophy (Computer Science)</strong><span>La Trobe University · 2022 – 2026</span></li>
+              <li><strong>Master of Data Science</strong> (Big Data Management and Cloud Computing)<span>La Trobe University · 2019 – 2021</span></li>
+              <li><strong>Bachelor of Information Technology</strong> (Software Engineering)<span>La Trobe University · 2016 – 2018</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="sub">Community</h3>
+            <ul class="edu">
+              <li><strong>Founder</strong>, La Trobe Computer Science Society</li>
+              <li><strong>Residential Advisor</strong></li>
+              <li><strong>Volunteer</strong>, Melbourne International Film Festival, Midsumma and Oxfam</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Want to talk? Reach me through <a href="https://github.com/alexnguyen96" rel="noopener">GitHub</a>.</p>
+      <p class="muted">A plain static site. No cookies, no trackers.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
