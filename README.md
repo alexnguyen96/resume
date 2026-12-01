@@ -4,12 +4,12 @@ Personal portfolio: research, open-source work, publications and experience.
 Live at **https://alexnguyen96.github.io/resume/**
 
 It is a plain static site: one HTML page, one stylesheet, one small script, no build step
-and no external requests (no fonts, analytics or trackers).
+and no external requests (no external fonts, analytics or trackers).
 
 ```
 index.html            all page content
-assets/css/style.css  styles (light and dark themes)
-assets/js/main.js     theme toggle and nav highlight (optional; the page works without it)
+assets/css/style.css  styles
+assets/js/main.js     mobile menu, breadcrumb and nav highlight (optional; the page works without it)
 assets/img/           figures, resized for the web
 assets/fonts/         Inter (self-hosted, SIL Open Font License, see OFL.txt)
 .nojekyll             tells GitHub Pages to serve the files as they are
@@ -19,7 +19,7 @@ assets/fonts/         Inter (self-hosted, SIL Open Font License, see OFL.txt)
 
 Change the text in `index.html`. Each section is marked with a comment banner
 (`HERO`, `RESEARCH`, `OPEN SOURCE`, `PUBLICATIONS`, `EXPERIENCE`, `SKILLS + EDUCATION`).
-Colours and sizes are CSS variables at the top of `style.css` (light first, then dark).
+Colours and sizes are CSS variables at the top of `style.css`.
 
 Preview locally:
 

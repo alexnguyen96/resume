@@ -1,22 +1,6 @@
 // Small enhancements only. The page works fully without JavaScript.
 (function () {
-  var root = document.documentElement;
   var topbar = document.querySelector('.topbar');
-
-  // ---- Theme toggle (light / dark), remembered per browser ----
-  var toggle = document.querySelector('.theme-toggle');
-  function effectiveTheme() {
-    var set = root.getAttribute('data-theme');
-    if (set === 'light' || set === 'dark') return set;
-    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  }
-  if (toggle) {
-    toggle.addEventListener('click', function () {
-      var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) {}
-    });
-  }
 
   // ---- Mobile menu ----
   var menuBtn = document.querySelector('.menu-toggle');

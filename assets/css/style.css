@@ -1,6 +1,6 @@
 /* ==========================================================================
    Portfolio styles. Plain CSS, no build step.
-   Minimal grayscale look: white / near-black ground, four text tones,
+   Minimal grayscale look: white ground, four text tones,
    hairline borders, Inter throughout, one narrow reading column.
    ========================================================================== */
 
@@ -40,7 +40,6 @@
 
   --shadow: 0 1px 2px rgba(0, 0, 0, .04);
   --plate: #ffffff;
-  --plate-dim: none;
 
   --col: 700px;
   --gutter: 20px;
@@ -50,56 +49,6 @@
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
   color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0a0a0a;
-    --bg-2: #171717;
-    --bg-3: #262626;
-    --bg-4: rgba(255, 255, 255, .06);
-    --elevated: #171717;
-    --text-1: rgba(255, 255, 255, .90);
-    --text-2: rgba(255, 255, 255, .70);
-    --text-3: rgba(255, 255, 255, .50);
-    --text-4: rgba(255, 255, 255, .32);
-    --label: var(--text-3);
-    --border: rgba(255, 255, 255, .12);
-    --border-2: rgba(255, 255, 255, .09);
-    --green-fg: #4ade80; --green-bg: rgba(34, 197, 94, .12);
-    --amber-fg: #fcd34d; --amber-bg: rgba(245, 158, 11, .14);
-    --blue-fg: #93c5fd;  --blue-bg: rgba(59, 130, 246, .14);
-    --sel-bg: rgba(240, 104, 0, .10);
-    --sel-fg: #ff6b01;
-    --shadow: inset 0 0 0 .5px rgba(255, 255, 255, .04), inset 0 .5px 0 0 rgba(255, 255, 255, .04), 0 1px 3px 0 rgba(0, 0, 0, .4);
-    --plate: #ececec;
-    --plate-dim: brightness(.93);
-    color-scheme: dark;
-  }
-}
-
-:root[data-theme="dark"] {
-  --bg: #0a0a0a;
-  --bg-2: #171717;
-  --bg-3: #262626;
-  --bg-4: rgba(255, 255, 255, .06);
-  --elevated: #171717;
-  --text-1: rgba(255, 255, 255, .90);
-  --text-2: rgba(255, 255, 255, .70);
-  --text-3: rgba(255, 255, 255, .50);
-  --text-4: rgba(255, 255, 255, .32);
-  --label: var(--text-3);
-  --border: rgba(255, 255, 255, .12);
-  --border-2: rgba(255, 255, 255, .09);
-  --green-fg: #4ade80; --green-bg: rgba(34, 197, 94, .12);
-  --amber-fg: #fcd34d; --amber-bg: rgba(245, 158, 11, .14);
-  --blue-fg: #93c5fd;  --blue-bg: rgba(59, 130, 246, .14);
-  --sel-bg: rgba(240, 104, 0, .10);
-  --sel-fg: #ff6b01;
-  --shadow: inset 0 0 0 .5px rgba(255, 255, 255, .04), inset 0 .5px 0 0 rgba(255, 255, 255, .04), 0 1px 3px 0 rgba(0, 0, 0, .4);
-  --plate: #ececec;
-  --plate-dim: brightness(.93);
-  color-scheme: dark;
 }
 
 /* ---------- Base ---------- */
@@ -207,14 +156,6 @@ section[id], article[id] { scroll-margin-top: 72px; }
 }
 .icon-btn:hover { background: var(--bg-3); color: var(--text-1); }
 .icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; }
-.theme-toggle .icon-moon { fill: currentColor; stroke: none; width: 18px; height: 18px; }
-.icon-sun { display: none; }
-:root[data-theme="dark"] .icon-sun { display: block; }
-:root[data-theme="dark"] .icon-moon { display: none; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .icon-sun { display: block; }
-  :root:not([data-theme="light"]) .icon-moon { display: none; }
-}
 
 .menu-toggle { display: none; margin-left: -4px; }
 .menu-toggle path { transform-origin: 12px 12px; transition: transform .2s ease; }
@@ -355,7 +296,6 @@ section[id], article[id] { scroll-margin-top: 72px; }
   border-radius: var(--radius);
   padding: clamp(8px, 1.6vw, 16px);
 }
-.plate img { filter: var(--plate-dim); }
 .plate .scroll-x > a { display: block; }
 .plate figcaption { color: var(--text-3); font-size: 14px; line-height: 1.55; margin-top: 10px; max-width: var(--col); }
 .wide {
@@ -497,7 +437,6 @@ section[id], article[id] { scroll-margin-top: 72px; }
 /* ---------- Responsive ---------- */
 @media (max-width: 760px) {
   .menu-toggle { display: grid; }
-  .theme-toggle { margin-left: auto; }
   .nav { display: none; }
   .topbar[data-open] .nav {
     display: flex;
